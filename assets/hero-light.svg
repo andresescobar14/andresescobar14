@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Andres Escobar — Full Stack Web Developer</title>
+  <desc id="desc">Cabecera de perfil en modo claro para Andres Escobar, Full Stack Web Developer especializado en Next.js, TypeScript, Node.js, Python y Supabase.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="82%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#3B82F6" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-indigo" cx="18%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="border-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#CBD5E1" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#A5B4FC" stop-opacity="0.7"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#64748B" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="1198" height="278" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    .float { animation: float 6.5s ease-in-out infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 68px 48px; }
+    .blink { animation: blink 1.15s steps(2, end) infinite; }
+    .edge { stroke-dasharray: 140 2820; animation: edge 12s linear infinite; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+    @keyframes pulse { 0%, 100% { opacity: 0.7; transform: scale(1); } 50% { opacity: 0.15; transform: scale(2.1); } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes edge { to { stroke-dashoffset: -2960; } }
+    @media (prefers-reduced-motion: reduce) {
+      .float, .pulse, .blink, .edge { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect width="1200" height="280" fill="url(#dots)"/>
+    <rect width="1200" height="280" fill="url(#glow-blue)"/>
+    <rect width="1200" height="280" fill="url(#glow-indigo)"/>
+
+    <!-- Left Column -->
+    <g class="fade-1">
+      <rect x="52" y="34" width="268" height="28" rx="14" fill="#EFF6FF" stroke="#BFDBFE"/>
+      <circle class="pulse" cx="68" cy="48" r="4" fill="#10B981"/>
+      <circle cx="68" cy="48" r="3.5" fill="#059669"/>
+      <text x="82" y="52" fill="#1D4ED8" font-size="11" font-weight="700" letter-spacing="1.1" class="mono">DISPONIBLE · FULL STACK DEV</text>
+    </g>
+
+    <g class="fade-2">
+      <text x="50" y="126" fill="#0F172A" font-size="56" font-weight="800" letter-spacing="-1.8">Andres Escobar<tspan fill="#2563EB">.</tspan></text>
+    </g>
+
+    <g class="fade-3">
+      <text x="52" y="164" fill="#334155" font-size="20" font-weight="500">Construyo plataformas web, SaaS e integraciones con IA</text>
+      <rect x="52" y="182" width="54" height="3" rx="1.5" fill="url(#accent)"/>
+    </g>
+
+    <g class="fade-4">
+      <g transform="translate(52, 206)">
+        <rect x="0" y="0" width="104" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="52" y="19.5" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="600">Next.js 16</text>
+
+        <rect x="114" y="0" width="108" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="168" y="19.5" text-anchor="middle" fill="#0369A1" font-size="12.5" font-weight="600">TypeScript</text>
+
+        <rect x="232" y="0" width="136" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="300" y="19.5" text-anchor="middle" fill="#047857" font-size="12.5" font-weight="600">Node.js &amp; Python</text>
+
+        <rect x="378" y="0" width="132" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="444" y="19.5" text-anchor="middle" fill="#4338CA" font-size="12.5" font-weight="600">Supabase &amp; SQL</text>
+      </g>
+    </g>
+
+    <!-- Right Code Card -->
+    <g class="card-in">
+      <g class="float">
+        <rect x="716" y="34" width="432" height="212" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <path d="M730 34H1134Q1148 34 1148 48V70H716V48Q716 34 730 34Z" fill="#F1F5F9"/>
+        <line x1="716" y1="70" x2="1148" y2="70" stroke="#E2E8F0"/>
+        <circle cx="736" cy="52" r="4.5" fill="#EF4444" fill-opacity="0.85"/>
+        <circle cx="752" cy="52" r="4.5" fill="#F59E0B" fill-opacity="0.85"/>
+        <circle cx="768" cy="52" r="4.5" fill="#10B981" fill-opacity="0.85"/>
+        <text x="932" y="56" text-anchor="middle" fill="#475569" font-size="12" class="mono">developer.ts</text>
+        <rect x="1104" y="42" width="28" height="19" rx="5" fill="#DBEAFE" stroke="#93C5FD"/>
+        <text x="1118" y="55" text-anchor="middle" fill="#1D4ED8" font-size="10" font-weight="700" class="mono">TS</text>
+
+        <g class="mono" font-size="14.5">
+          <text x="738" y="102"><tspan fill="#4F46E5">const </tspan><tspan fill="#0F172A">andres</tspan><tspan fill="#64748B"> = {</tspan></text>
+          <text x="756" y="126"><tspan fill="#475569">role: </tspan><tspan fill="#0369A1">"Full Stack Developer"</tspan><tspan fill="#64748B">,</tspan></text>
+          <text x="756" y="150"><tspan fill="#475569">frontend: </tspan><tspan fill="#64748B">[</tspan><tspan fill="#0284C7">"Next.js"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#0284C7">"React"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#0284C7">"TS"</tspan><tspan fill="#64748B">],</tspan></text>
+          <text x="756" y="174"><tspan fill="#475569">backend: </tspan><tspan fill="#64748B">[</tspan><tspan fill="#047857">"Node.js"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#047857">"Python"</tspan><tspan fill="#64748B">],</tspan></text>
+          <text x="756" y="198"><tspan fill="#475569">focus: </tspan><tspan fill="#6D28D9">"SaaS, APIs &amp; AI Apps"</tspan></text>
+          <text x="738" y="222"><tspan fill="#64748B">};</tspan></text>
+          <rect class="blink" x="762" y="209" width="8" height="15" rx="1" fill="#2563EB"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="278" rx="18" fill="none" stroke="url(#border-grad)" stroke-width="1.2"/>
+  <rect class="edge" x="1" y="1" width="1198" height="278" rx="18" fill="none" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.5"/>
+</svg>
